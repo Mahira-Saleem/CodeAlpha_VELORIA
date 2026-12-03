@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7F4EF">
+  <title>VELORIA | Curated Pieces, Timeless Beauty</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="brand">
+      <strong>VELORIA</strong>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#" class="active">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#arrivals">New Arrivals</a>
+      <a href="#about">About</a>
+      <a href="#footer">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" id="searchJump" aria-label="Search" title="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </button>
+
+      <button type="button" id="wishlistBtn" aria-label="Wishlist" title="Saved items">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 20.5s-7-4.4-9.2-8.7C1.2 8.7 3.4 5 7 5c2.1 0 3.8 1.1 5 2.7C13.2 6.1 14.9 5 17 5c3.6 0 5.8 3.7 4.2 6.8-2.2 4.3-9.2 8.7-9.2 8.7z"></path>
+        </svg>
+        <sup id="wishCount">0</sup>
+      </button>
+
+      <button type="button" id="accountBtn" aria-label="Account" title="Account">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 20c0-3.6 3.6-6 8-6s8 2.4 8 6"></path>
+        </svg>
+        <span class="user-tag" id="userTag"></span>
+      </button>
+
+      <button type="button" id="cartBtn" aria-label="Shopping Bag" title="Bag">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M6 7h12l1 13H5L6 7z"></path>
+          <path d="M9 7a3 3 0 0 1 6 0"></path>
+        </svg>
+        <sup id="cartCount" class="badge-alert">0</sup>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+<section class="hero" id="heroSection">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">CRAFTED FOR MOMENTS</p>
+        <h1>Curated Pieces,<br><em>Timeless Beauty</em></h1>
+        <p class="hero-sub">VELORIA — Thoughtfully crafted essentials, everyday skincare, and timeless pieces for a calm routine.</p>
+        <a href="#shop" class="hero-cta">DISCOVER COLLECTIONS <span>→</span></a>
+      </div>
+
+      <aside class="hero-perks" aria-label="Brand highlights">
+        <div class="hero-perk">
+          <span class="hero-perk-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 21c4-3 7-6.5 7-11a7 7 0 0 0-14 0c0 4.5 3 8 7 11z"></path>
+              <path d="M12 10v6"></path>
+            </svg>
+          </span>
+          <span>FINEST<br>INGREDIENTS</span>
+        </div>
+
+        <div class="hero-perk">
+          <span class="hero-perk-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10 4h4v3h-4z"></path>
+              <rect x="7" y="7" width="10" height="13" rx="2"></rect>
+            </svg>
+          </span>
+          <span>LONG LASTING<br>CARE</span>
+        </div>
+
+        <div class="hero-perk">
+          <span class="hero-perk-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="8" width="18" height="13" rx="1.5"></rect>
+              <path d="M3 12h18M12 8v13M12 8c-1.8 0-3-1-3-2.3S10.2 3.5 12 8zm0 0c1.8 0 3-1 3-2.3S13.8 3.5 12 8z"></path>
+            </svg>
+          </span>
+          <span>ELEGANT<br>PACKAGING</span>
+        </div>
+
+        <div class="hero-perk">
+          <span class="hero-perk-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="8.5"></circle>
+              <path d="M12 7.5v4.5l3 2"></path>
+            </svg>
+          </span>
+          <span>MADE WITH<br>PASSION</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hero-dots" id="heroDots">
+      <button type="button" class="dot active" aria-label="Slide 1"></button>
+      <button type="button" class="dot" aria-label="Slide 2"></button>
+      <button type="button" class="dot" aria-label="Slide 3"></button>
+      <button type="button" class="dot" aria-label="Slide 4"></button>
+    </div>
+  </section>
+
+
+
+    <!-- SHOP BY CATEGORY -->
+    <section class="section-block">
+      <div class="section-top">
+        <h2>Shop by Category</h2>
+        <button type="button" class="view-all" id="viewAllCategories">View All →</button>
+      </div>
+      <div class="category-row" id="categoryCircles"></div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section-block" id="shop">
+      <div class="section-top">
+        <h2>Best Sellers</h2>
+        <button type="button" class="view-all" id="resetFiltersBtn">View All →</button>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-pills" id="filters"></div>
+        <input id="searchInput" type="search" placeholder="Search pieces..." aria-label="Search products">
+      </div>
+
+      <div class="grid-4" id="products">
+        <p class="loading">Loading collection...</p>
+      </div>
+      <p class="empty hidden" id="empty">No matching pieces found.</p>
+    </section>
+
+    <!-- DUAL PROMO BANNERS -->
+    <section class="promo-row" id="about">
+      <article class="promo-card promo-left">
+        <img src="img/serum-box.jpg" alt="Autumn Essentials" loading="lazy">
+        <div class="promo-copy">
+          <h3>Autumn<br>Essentials</h3>
+          <p>Light fabrics. Fresh styles.<br>Endless possibilities.</p>
+          <a href="#shop" class="btn-dark btn-xs">Shop Now →</a>
+        </div>
+      </article>
+
+      <article class="promo-card promo-right">
+        <div class="promo-copy">
+          <h3>Beauty &amp; Scents<br>Up to 30% Off</h3>
+          <p>Complete your look with<br>the perfect details.</p>
+          <a href="#shop" class="btn-dark btn-xs">Shop Now →</a>
+        </div>
+        <img src="img/bodyLotion.jpg" alt="Beauty and Scents" loading="lazy">
+      </article>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section-block" id="arrivals">
+      <div class="section-top">
+        <h2>New Arrivals</h2>
+        <a href="#shop" class="view-all">View all →</a>
+      </div>
+      <div class="grid-4" id="newArrivals"></div>
+    </section>
+
+    <!-- FEATURES STRIP (SVG ICONS) -->
+    <section class="features-strip">
+      <div class="feat">
+        <span class="feat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M3 7h12v9H3z"></path>
+            <path d="M15 10h4l2 3v3h-6v-6z"></path>
+            <circle cx="7" cy="17" r="1.8"></circle>
+            <circle cx="18" cy="17" r="1.8"></circle>
+          </svg>
+        </span>
+        <div>
+          <strong>Free Shipping</strong>
+          <small>Complimentary delivery</small>
+        </div>
+      </div>
+
+      <div class="feat">
+        <span class="feat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Secure Payment</strong>
+          <small>100% protected checkout</small>
+        </div>
+      </div>
+
+      <div class="feat">
+        <span class="feat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M4 13a8 8 0 0 1 16 0"></path>
+            <rect x="3" y="13" width="3.5" height="6" rx="1.5"></rect>
+            <rect x="17.5" y="13" width="3.5" height="6" rx="1.5"></rect>
+            <path d="M17.5 19a3 3 0 0 1-3 2h-2"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>24/7 Support</strong>
+          <small>Dedicated assistance</small>
+        </div>
+      </div>
+
+      <div class="feat">
+        <span class="feat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M20 11a8 8 0 0 0-14-5.3L4 8"></path>
+            <path d="M4 4v4h4"></path>
+            <path d="M4 13a8 8 0 0 0 14 5.3l2-2.3"></path>
+            <path d="M20 20v-4h-4"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Easy Returns</strong>
+          <small>Hassle-free exchanges</small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Maison Claire+</strong>
+        <p>Fashion · Lifestyle · Edit</p>
+        <div class="footer-socials" aria-label="Social links">
+          <a href="#footer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+            </svg>
+          </a>
+          <a href="#footer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M14 9h3V6h-3a3 3 0 0 0-3 3v3H8v3h3v6h3v-6h2.5l.5-3H14V9z"></path>
+            </svg>
+          </a>
+          <a href="#footer" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M10 19l1.5-5.5M12 8a3.5 3.5 0 0 1 3.5 3.5c0 2-1.2 3.5-2.8 3.5-1 0-1.7-.6-1.5-1.5L12 10"></path>
+            </svg>
+          </a>
+          <a href="#footer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M14 4v11a3.5 3.5 0 1 1-3.5-3.5"></path>
+              <path d="M14 4c1 2.4 2.8 3.8 5 4"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#arrivals">New Arrivals</a>
+        <a href="#about">About</a>
+        <a href="#footer">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <a href="#footer">FAQ</a>
+        <a href="#footer">Shipping</a>
+        <a href="#footer">Returns</a>
+        <a href="#shop">Size Guide</a>
+        <a href="#shop">Order Status</a>
+      </div>
+
+      <div class="footer-col footer-news">
+        <h4>Stay in the loop</h4>
+        <p>Get the latest sales and offers</p>
+        <form id="newsletterForm" class="footer-news-form">
+          <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Maison Claire. All rights reserved.</span>
+      <div class="footer-cards">
+        <span>COD</span>
+        <span>VISA</span>
+        <span>MC</span>
+        <span>PAY</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OVERLAY & DRAWER / MODALS -->
+  <div class="shade" id="shade"></div>
+
+  <aside class="cart" id="cart">
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">YOUR BAG</p>
+        <h2>Shopping Bag <small id="bagCount">(0)</small></h2>
+      </div>
+      <button class="close" data-close type="button">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="subtotal">Rs. 0</strong>
+      </div>
+      <p>Cash on Delivery available.</p>
+      <button class="btn-dark wide" id="checkoutBtn" type="button">Proceed to Checkout →</button>
+    </div>
+  </aside>
+
+  <section class="modal product-modal" id="productModal">
+    <button class="close" data-close type="button">×</button>
+    <div id="productDetail"></div>
+  </section>
+
+  <section class="modal small-modal" id="authModal">
+    <button class="close" data-close type="button">×</button>
+    <p class="eyebrow">ACCOUNT</p>
+    <h2 id="authHeading">Welcome back</h2>
+    <div class="tabs">
+      <button class="chosen" data-mode="login" type="button">SIGN IN</button>
+      <button data-mode="register" type="button">CREATE ACCOUNT</button>
+    </div>
+    <form id="authForm">
+      <label id="nameWrap" class="hidden">FULL NAME <input name="name" autocomplete="name"></label>
+      <label>EMAIL ADDRESS <input name="email" type="email" required autocomplete="email"></label>
+      <label>PASSWORD <input name="password" type="password" minlength="6" required autocomplete="current-password"></label>
+      <p class="error" id="authError"></p>
+      <button class="btn-dark wide" id="authSubmit" type="submit">SIGN IN →</button>
+    </form>
+  </section>
+
+  <section class="modal small-modal" id="checkoutModal">
+    <button class="close" data-close type="button">×</button>
+    <p class="eyebrow">CHECKOUT</p>
+    <h2>Delivery Details</h2>
+    <div id="checkoutSummary" class="summary"></div>
+    <form id="checkoutForm">
+      <label>SHIPPING ADDRESS <textarea name="shippingAddress" rows="3" required minlength="5" placeholder="House, street, area, city"></textarea></label>
+      <p class="error" id="checkoutError"></p>
+      <button class="btn-dark wide" id="placeOrder" type="submit">PLACE ORDER →</button>
+    </form>
+  </section>
+
+  <section class="modal small-modal" id="receiptModal">
+    <button class="close" data-close type="button">×</button>
+    <p class="eyebrow">CONFIRMED</p>
+    <h2>Thank you.</h2>
+    <p>Your order has been placed.</p>
+    <div id="receipt"></div>
+    <button class="btn-dark wide" data-close type="button">CONTINUE SHOPPING →</button>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
